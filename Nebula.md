@@ -95,3 +95,5 @@ lighthouse:
   # Remove other Lighthouses addresses
   # hosts:
 ```
+
+Then, reach out to Technical Committee so we can verify and include your node into list of available Lighthouses.
