@@ -54,12 +54,14 @@ cipher: aes
 # List of known hosts and their public IPs to bootstrap from
 static_host_map:
   "fd79:7636:1f08:883d::008": ["lanskoe.loc.bksp.in:39242"]
+  "fd79:7636:1f08:883d::009": ["ta.leitud.ee:39242"]
 
 # Lighthouses are used by hosts to discover each other.
 lighthouse:
   am_lighthouse: false
   hosts:
     - "fd79:7636:1f08:883d::008"
+    - "fd79:7636:1f08:883d::009"
 
 # Listen for Nebula connections on all interfaces
 listen:
